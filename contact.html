@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak & Lokasi | Star Champs Indonesia</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+    <!-- Page Transition Overlay -->
+    <div class="page-transition-overlay active">
+        <div class="star-loader">⭐</div>
+    </div>
+
+    <!-- Background Layer -->
+    <div class="sky-bg"></div>
+    <div class="clouds-layer">
+        <div class="cloud cloud-1"></div>
+        <div class="cloud cloud-2"></div>
+    </div>
+    <div class="grass-layer">
+        <svg class="grass-svg" preserveAspectRatio="none" viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 80V27.3276C120.301 45.4549 240.601 54.5186 360 48.9103C479.399 43.3021 598.798 23.0219 718 11.7583C837.202 0.494695 956.404 -1.75231 1076 2.37344C1195.6 6.49918 1315.2 16.9977 1440 22.8687V80H0Z" fill="url(#paint0_linear)"/>
+            <defs>
+                <linearGradient id="paint0_linear" x1="720" y1="0" x2="720" y2="80" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#9CCC65"/>
+                    <stop offset="1" stop-color="#66BB6A"/>
+                </linearGradient>
+            </defs>
+        </svg>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="nav-logo-icon anim-sway">⭐</div>
+                Star Champs
+            </a>
+            
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item relative">
+                    <a href="#" class="nav-link">Tentang Kami <span class="arrow">▼</span></a>
+                    <div class="nav-dropdown">
+                        <a href="about/index.html"><span class="dd-icon">🏢</span> Profil Star Champs</a>
+                        <a href="about/our-team.html"><span class="dd-icon">👩‍⚕️</span> Tim Kami</a>
+                        <a href="about/facilities.html"><span class="dd-icon">🎪</span> Fasilitas</a>
+                    </div>
+                </li>
+                <li class="nav-item relative">
+                    <a href="programs/index.html" class="nav-link">Program <span class="arrow">▼</span></a>
+                    <div class="nav-dropdown">
+                        <a href="programs/index.html"><span class="dd-icon">📂</span> Semua Program</a>
+                        <a href="programs/star-bloom.html"><span class="dd-icon">👶</span> Star Bloom</a>
+                        <a href="programs/star-play.html"><span class="dd-icon">🧸</span> Star Play</a>
+                        <a href="programs/star-sensory.html"><span class="dd-icon">👁️</span> Star Sensory</a>
+                        <a href="programs/star-physical.html"><span class="dd-icon">🏃</span> Star Physical</a>
+                        <a href="programs/star-harmony.html"><span class="dd-icon">🤝</span> Star Harmony</a>
+                        <a href="programs/star-synergy.html"><span class="dd-icon">✨</span> Star Synergy</a>
+                    </div>
+                </li>
+                <li class="nav-item relative">
+                    <a href="pricing/index.html" class="nav-link">Harga <span class="arrow">▼</span></a>
+                    <div class="nav-dropdown">
+                        <a href="pricing/index.html"><span class="dd-icon">📋</span> Daftar Harga</a>
+                        <a href="pricing/sensory-pricing.html"><span class="dd-icon">🎯</span> Terapi Reguler</a>
+                        <a href="pricing/packages.html"><span class="dd-icon">📦</span> Paket Hemat</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link" style="color: var(--orange-dark); font-weight: 700;">Kontak</a>
+                </li>
+                <li class="nav-item ml-md">
+                    <a href="pricing/assessment.html" class="btn btn-primary nav-cta">Daftar Sekarang</a>
+                </li>
+            </ul>
+            
+            <div class="nav-hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Mobile Menu Container (Isinya di-clone via JS jika perlu, atau hardcoded) -->
+    <!-- (Disalin dari index.html untuk simplicity) -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-items">
+            <a href="index.html" class="mobile-nav-link">🏠 Home</a>
+            <a href="about/index.html" class="mobile-nav-link">🏢 Tentang Kami</a>
+            <a href="programs/index.html" class="mobile-nav-link">🌟 Program</a>
+            <a href="pricing/index.html" class="mobile-nav-link">🏷️ Harga</a>
+            <a href="contact.html" class="mobile-nav-link" style="color: var(--orange-dark);">📞 Kontak</a>
+        </div>
+    </div>
+
+    <!-- MAIN WRAPPER -->
+    <main class="page-wrapper">
+        
+        <!-- PAGE HERO -->
+        <section class="page-hero">
+            <div class="container text-center reveal">
+                <span class="section-badge mb-sm">Sapa Kami</span>
+                <h1 class="page-hero-title mb-sm">Hubungi <span>Star Champs</span></h1>
+                <p class="page-hero-desc">Punya pertanyaan seputar program terapi atau ingin menjadwalkan kunjungan? Jangan ragu untuk menghubungi tim admin kami!</p>
+                
+                <div class="breadcrumb flex-center mt-md">
+                    <a href="index.html">Home</a> <span class="sep">&gt;</span> <span class="current">Kontak Kami</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT CONTENT -->
+        <section class="section pt-0 reveal reveal-delay-2">
+            <div class="container">
+                <div class="grid-2 align-start">
+                    
+                    <!-- Contact Infos -->
+                    <div class="flex-col gap-lg">
+                        <div class="info-card">
+                            <div class="info-card-icon icon-bounce" style="background: var(--grad-green);">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.099.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 3.825.001 6.938 3.113 6.938 6.938-.001 3.825-3.113 6.938-6.938 6.938z"/></svg>
+                            </div>
+                            <div>
+                                <div class="info-card-title">WhatsApp Admin</div>
+                                <div class="info-card-value"><a href="#" class="btn-wa display-wa-number" style="background: none; color: #25D366; box-shadow: none; padding: 0; font-size: 1.2rem; display:inline;">0822-2422-4608</a></div>
+                                <p style="font-size: 0.85rem; color: var(--text-mid); margin-top: 4px;">Klik untuk chat langsung dengan kami.</p>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-card-icon anim-pulse" style="background: var(--grad-pink);">
+                                <span style="color: white; font-family: var(--font-heading);">IG</span>
+                            </div>
+                            <div>
+                                <div class="info-card-title">Instagram</div>
+                                <div class="info-card-value"><a href="https://instagram.com/starchamps.id" target="_blank">@starchamps.id</a></div>
+                                <p style="font-size: 0.85rem; color: var(--text-mid); margin-top: 4px;">Follow untuk update program & edukasi harian.</p>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-card-icon" style="background: var(--grad-blue);">
+                                📍
+                            </div>
+                            <div>
+                                <div class="info-card-title">Lokasi Center</div>
+                                <div class="info-card-value" style="font-size: 0.95rem; line-height: 1.4;">Mall @ Alam Sutera Lt. 1<br>Tangerang, Banten</div>
+                                <p style="font-size: 0.85rem; color: var(--text-mid); margin-top: 4px;">Parkir yang luas dan mudah diakses.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="glass-card p-xl mt-md" style="padding: 24px;">
+                            <h3 class="mb-sm" style="font-family: var(--font-heading); font-size: 1.2rem; color: var(--orange-dark);">Jam Operasional</h3>
+                            <ul style="color: var(--text-mid); font-size: 0.95rem; line-height: 1.8;">
+                                <li class="flex-between"><span>Senin - Jumat</span> <strong>09.00 - 18.00 WIB</strong></li>
+                                <li class="flex-between"><span>Sabtu</span> <strong>08.00 - 15.00 WIB</strong></li>
+                                <li class="flex-between" style="color: var(--red);"><span>Minggu / Tanggal Merah</span> <strong>Tutup</strong></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Map Embed -->
+                    <div class="map-wrapper" style="height: 100%;">
+                        <!-- URL di-inject dari js/data.js di sini (fallback) -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15864.212001716386!2d106.64332355!3d-6.23075675!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69fb7a224a1803%3A0xe74ce1cf2d02c896!2sMall%20%40%20Alam%20Sutera!5e0!3m2!1sen!2sid!4v1700000000000!5m2!1sen!2sid" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            style="min-height: 500px; border-radius: 16px;">
+                        </iframe>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA BANNER -->
+        <section class="section pt-0">
+            <div class="container container-sm text-center">
+                <div class="glass-card p-xl" style="padding: 40px; border: 2px solid var(--orange-light);">
+                    <div class="anim-bounce" style="font-size: 3rem; margin-bottom: 16px;">💬</div>
+                    <h2 style="font-family: var(--font-heading); font-size: 2rem; color: var(--orange-dark); margin-bottom: 12px;">Konsultasi Gratis!</h2>
+                    <p style="color: var(--text-mid); font-size: 1.05rem; margin-bottom: 24px;">Masih ragu program mana yang tepat untuk si kecil? Hubungi kami sekarang dan temukan solusinya.</p>
+                    <a href="#" class="btn btn-wa btn-lg btn-ripple" data-wa-text="Halo, saya ingin reservasi untuk konsultasi gratis mengenai anak saya.">Chat di WhatsApp Sekarang</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3 class="anim-sway" style="display:inline-block;">⭐</h3> <h3>Star Champs</h3>
+                    <p>Pusat Intervensi Dini dan Terapi Tumbuh Kembang Anak Berkebutuhan Khusus terpercaya di Tangerang.</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Star Champs Indonesia. Hak Cipta Dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/animations.js"></script>
+</body>
+</html>

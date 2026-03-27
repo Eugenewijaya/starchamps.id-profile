@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tim Terapis & Profesional | Star Champs Indonesia</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="../assets/css/main.css">
+    <link rel="stylesheet" href="../assets/css/animations.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+
+    <style>
+        /* Khusus Team Card */
+        .team-card {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            background: white;
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+        }
+        
+        .team-img-wrapper {
+            position: relative;
+            padding-top: 100%; /* 1:1 Aspect Ratio */
+            overflow: hidden;
+            border-bottom: 4px solid var(--orange-light);
+        }
+        
+        .team-img-wrapper img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top;
+            transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        
+        .team-card:hover .team-img-wrapper img {
+            transform: scale(1.08) translateY(-5px);
+        }
+        
+        .team-social {
+            position: absolute;
+            bottom: 16px;
+            right: 16px;
+            display: flex;
+            gap: 8px;
+            z-index: 10;
+        }
+        
+        .team-social-btn {
+            width: 32px;
+            height: 32px;
+            background: var(--card-bg);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--orange-dark);
+            font-weight: 700;
+            font-size: 0.8rem;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition-fast);
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        
+        .team-card:hover .team-social-btn {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .team-card:hover .team-social-btn:nth-child(1) { transition-delay: 0.05s; }
+        .team-card:hover .team-social-btn:nth-child(2) { transition-delay: 0.1s; }
+        
+        .team-social-btn:hover {
+            background: var(--orange);
+            color: white;
+        }
+
+        .team-content {
+            padding: 24px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .team-rating {
+            font-size: 0.8rem;
+            color: var(--yellow-dark);
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+        }
+        
+        .team-name {
+            font-family: var(--font-heading);
+            font-size: 1.3rem;
+            color: var(--text-dark);
+            margin-bottom: 4px;
+        }
+        
+        .team-role {
+            font-size: 0.9rem;
+            color: var(--sky-deep);
+            font-weight: 600;
+            margin-bottom: 16px;
+            border-bottom: 1px dashed rgba(0,0,0,0.1);
+            padding-bottom: 16px;
+        }
+        
+        .team-quote {
+            font-style: italic;
+            font-size: 0.95rem;
+            color: var(--text-mid);
+            line-height: 1.6;
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+        
+        .team-specialties {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        
+        .team-badge {
+            background: var(--sky-light);
+            color: var(--sky-deep);
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body style="background: var(--sky-light);">
+    <div class="page-transition-overlay active">
+        <div class="star-loader">⭐</div>
+    </div>
+
+    <!-- Background Layer -->
+    <div class="sky-bg"></div>
+    <div class="clouds-layer"><div class="cloud cloud-1"></div></div>
+
+    <!-- Navbar -->
+    <nav class="navbar scrolled" style="background: rgba(255,255,255,0.97) !important;">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">
+                <div class="nav-logo-icon anim-sway">⭐</div>
+                Star Champs
+            </a>
+            
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link" style="color: var(--orange-dark); font-weight: 700;">Tentang Kami</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="page-wrapper container" style="max-width: 1200px; padding-top: 100px;">
+        
+        <!-- A. HEADER SECTION -->
+        <div class="breadcrumb mb-md reveal text-center flex-center">
+            <a href="../index.html">Home</a> <span class="sep">&gt;</span> 
+            <a href="index.html">Tentang</a> <span class="sep">&gt;</span> 
+            <span class="current">Tim Ahli</span>
+        </div>
+
+        <section class="page-hero pt-0 pb-md text-center reveal">
+            <span class="section-badge mb-sm" style="background:var(--grad-orange); color:white; box-shadow:none;">Berdedikasi & Bersertifikat</span>
+            <h1 class="page-hero-title mb-sm">Tim Profesional <span>Partner Anda</span></h1>
+            <p class="page-hero-desc">Para terapis dan pelatih yang tidak hanya melempar instruksi, tapi turun ke matras bermain sejajar bersama si kecil.</p>
+        </section>
+
+        <!-- Dynamic Filter (Disambungkan dengan team grid di JS) -->
+        <div class="filter-tabs reveal reveal-delay-2" style="margin-top:20px; margin-bottom: 40px;">
+            <button class="filter-btn active team-filter-btn" data-filter="all">Semua Profil</button>
+            <button class="filter-btn team-filter-btn" data-filter="terapis">Terapis Klinik</button>
+            <button class="filter-btn team-filter-btn" data-filter="coach">Physical Coach</button>
+            <button class="filter-btn team-filter-btn" data-filter="admin">Admin & Edukasi</button>
+        </div>
+
+        <!-- TEAM GRID CONTAINER -->
+        <div id="team-grid" class="grid-auto stagger-children mb-3xl" style="--space-lg: 32px;">
+            <!-- Ini akan di-inject oleh gallery.js membaca file data.js -->
+            
+            <!-- Skeleton Loading State -->
+            <div class="skeleton" style="height:450px; border-radius:32px;"></div>
+            <div class="skeleton" style="height:450px; border-radius:32px;"></div>
+            <div class="skeleton" style="height:450px; border-radius:32px;"></div>
+            <div class="skeleton" style="height:450px; border-radius:32px;"></div>
+        </div>
+
+        <div class="divider mb-xl"></div>
+        
+        <!-- CALL TO ACTION -->
+        <div class="glass-card mb-3xl p-xl text-center reveal" style="padding:40px; background:var(--grad-blue);">
+            <div class="anim-float mb-md text-white" style="font-size:3rem;">🤝</div>
+            <h3 style="font-family:var(--font-heading); font-size:1.8rem; color:white; margin-bottom:16px;">Ingin Diskusi Lebih Lanjut?</h3>
+            <p style="color:rgba(255,255,255,0.9); margin-bottom:24px; font-size:1.05rem;">Buat appointment asesmen awal bersama tim klinis Star Champs.</p>
+            <a href="../pricing/assessment.html" class="btn btn-secondary btn-lg" style="color:var(--sky-deep);">Jadwalkan Konsultasi Awal</a>
+        </div>
+
+    </main>
+
+    <footer class="footer mt-0">
+        <div class="container text-center py-sm">
+            <p style="color:rgba(255,255,255,0.7);">&copy; 2024 Star Champs Indonesia.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../assets/js/data.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/gallery.js"></script> <!-- Injecting the dynamic team -->
+    <script src="../assets/js/animations.js"></script>
+</body>
+</html>

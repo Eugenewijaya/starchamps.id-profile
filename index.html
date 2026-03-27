@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Star Champs Indonesia | Pusat Terapi Anak Berkebutuhan Khusus</title>
+    <meta name="description" content="E-Catalogue Star Champs Indonesia: Program terapi okupasi, sensori, fisik, dan kesiapan sekolah untuk anak berkebutuhan khusus berbasis intervensi dini yang menyenangkan.">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+    <!-- Page Transition Overlay -->
+    <div class="page-transition-overlay active">
+        <div class="star-loader">⭐</div>
+    </div>
+
+    <!-- Sky Background System -->
+    <div class="sky-bg"></div>
+    <div class="clouds-layer">
+        <div class="cloud cloud-1"></div>
+        <div class="cloud cloud-2"></div>
+        <div class="cloud cloud-3"></div>
+        <div class="cloud cloud-4"></div>
+    </div>
+    <div class="grass-layer">
+        <svg class="grass-svg" preserveAspectRatio="none" viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 80V27.3276C120.301 45.4549 240.601 54.5186 360 48.9103C479.399 43.3021 598.798 23.0219 718 11.7583C837.202 0.494695 956.404 -1.75231 1076 2.37344C1195.6 6.49918 1315.2 16.9977 1440 22.8687V80H0Z" fill="url(#paint0_linear)"/>
+            <defs>
+                <linearGradient id="paint0_linear" x1="720" y1="0" x2="720" y2="80" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#9CCC65"/>
+                    <stop offset="1" stop-color="#66BB6A"/>
+                </linearGradient>
+            </defs>
+        </svg>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="nav-logo-icon anim-sway">⭐</div>
+                Star Champs
+            </a>
+            
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link" style="color: var(--orange-dark); font-weight: 700;">Home</a>
+                </li>
+                <li class="nav-item relative">
+                    <a href="#" class="nav-link">Tentang Kami <span class="arrow">▼</span></a>
+                    <div class="nav-dropdown">
+                        <a href="about/index.html"><span class="dd-icon">🏢</span> Profil Star Champs</a>
+                        <a href="about/our-team.html"><span class="dd-icon">👩‍⚕️</span> Tim Kami</a>
+                        <a href="about/facilities.html"><span class="dd-icon">🎪</span> Fasilitas</a>
+                    </div>
+                </li>
+                <li class="nav-item relative">
+                    <a href="programs/index.html" class="nav-link">Program <span class="arrow">▼</span></a>
+                    <div class="nav-dropdown">
+                        <a href="programs/index.html"><span class="dd-icon">📂</span> Semua Program</a>
+                        <a href="programs/star-bloom.html"><span class="dd-icon">👶</span> Star Bloom</a>
+                        <a href="programs/star-play.html"><span class="dd-icon">🧸</span> Star Play</a>
+                        <a href="programs/star-sensory.html"><span class="dd-icon">👁️</span> Star Sensory</a>
+                        <a href="programs/star-physical.html"><span class="dd-icon">🏃</span> Star Physical</a>
+                        <a href="programs/star-harmony.html"><span class="dd-icon">🤝</span> Star Harmony</a>
+                        <a href="programs/star-synergy.html"><span class="dd-icon">✨</span> Star Synergy</a>
+                        <a href="programs/star-ready-for-school.html"><span class="dd-icon">🎒</span> Star Ready for School</a>
+                    </div>
+                </li>
+                <li class="nav-item relative">
+                    <a href="pricing/index.html" class="nav-link">Harga <span class="arrow">▼</span></a>
+                    <div class="nav-dropdown">
+                        <a href="pricing/index.html"><span class="dd-icon">📋</span> Daftar Harga</a>
+                        <a href="pricing/sensory-pricing.html"><span class="dd-icon">🎯</span> Terapi Reguler</a>
+                        <a href="pricing/packages.html"><span class="dd-icon">📦</span> Paket Hemat</a>
+                        <a href="pricing/assessment.html"><span class="dd-icon">📝</span> Assessment</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Kontak</a>
+                </li>
+                <li class="nav-item ml-md">
+                    <a href="pricing/assessment.html" class="btn btn-primary nav-cta">Daftar Sekarang</a>
+                </li>
+            </ul>
+            
+            <div class="nav-hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-items">
+            <a href="index.html" class="mobile-nav-link" style="color: var(--orange-dark);">🏠 Home</a>
+            
+            <div>
+                <a href="#" class="mobile-nav-link mobile-dropdown-toggle">🏢 Tentang Kami <span class="arrow" style="margin-left:auto;">▼</span></a>
+                <div style="display: none;">
+                    <a href="about/index.html" class="mobile-sub-link">Profil Star Champs</a>
+                    <a href="about/our-team.html" class="mobile-sub-link">Tim Kami</a>
+                    <a href="about/facilities.html" class="mobile-sub-link">Fasilitas</a>
+                </div>
+            </div>
+            
+            <div>
+                <a href="programs/index.html" class="mobile-nav-link mobile-dropdown-toggle">🌟 Program <span class="arrow" style="margin-left:auto;">▼</span></a>
+                <div style="display: none;">
+                    <a href="programs/index.html" class="mobile-sub-link">Semua Program</a>
+                    <a href="programs/star-bloom.html" class="mobile-sub-link">Star Bloom (1-3 Th)</a>
+                    <a href="programs/star-play.html" class="mobile-sub-link">Star Play (3-7 Th)</a>
+                    <a href="programs/star-sensory.html" class="mobile-sub-link">Star Sensory</a>
+                    <a href="programs/star-physical.html" class="mobile-sub-link">Star Physical</a>
+                    <a href="programs/star-harmony.html" class="mobile-sub-link">Star Harmony</a>
+                    <a href="programs/star-synergy.html" class="mobile-sub-link">Star Synergy</a>
+                    <a href="programs/star-ready-for-school.html" class="mobile-sub-link">Star Ready for School</a>
+                </div>
+            </div>
+            
+            <div>
+                <a href="pricing/index.html" class="mobile-nav-link mobile-dropdown-toggle">🏷️ Harga <span class="arrow" style="margin-left:auto;">▼</span></a>
+                <div style="display: none;">
+                    <a href="pricing/index.html" class="mobile-sub-link">Daftar Harga Lengkap</a>
+                    <a href="pricing/sensory-pricing.html" class="mobile-sub-link">Terapi Reguler</a>
+                    <a href="pricing/packages.html" class="mobile-sub-link">Paket Hemat</a>
+                    <a href="pricing/assessment.html" class="mobile-sub-link">Screening & Assessment</a>
+                </div>
+            </div>
+            
+            <a href="contact.html" class="mobile-nav-link">📞 Kontak</a>
+            
+            <div class="mt-xl">
+                <a href="pricing/assessment.html" class="btn btn-primary w-full" style="justify-content: center;">Daftar Sekarang</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN WRAPPER -->
+    <main class="page-wrapper">
+        
+        <!-- HERO SECTION -->
+        <section class="section hero-section" style="padding-top: 140px; padding-bottom: 20px;">
+            <div class="container text-center reveal">
+                <h1 class="page-hero-title mb-md">Setiap Anak Adalah <br><span>Bintang yang Bersinar</span></h1>
+                <p class="page-hero-desc mb-lg">Pusat terapi tumbuh kembang anak berkebutuhan khusus dengan intervensi berbasis bermain yang ceria, aman, dan memicu potensi optimal si kecil.</p>
+                
+                <div class="flex-center gap-md">
+                    <a href="programs/index.html" class="btn btn-primary btn-lg btn-ripple">Lihat Program</a>
+                    <a href="contact.html" class="btn btn-secondary btn-lg btn-ripple">Konsultasi Gratis</a>
+                </div>
+            </div>
+            
+            <!-- Mascots in Hero -->
+            <div class="mascot-scene container relative mt-xl">
+                <!-- Simple emojis used as mascots if true SVG/images aren't available -->
+                <div class="mascot-star" style="font-size: 5rem;">⭐</div>
+                <div class="mascot-rabbit" style="font-size: 4.5rem; transform: scaleX(-1);">🐰</div>
+                <div class="mascot-elephant" style="font-size: 5.5rem;">🐘</div>
+                <div class="mascot-butterfly" style="font-size: 3rem;">🦋</div>
+            </div>
+        </section>
+
+        <!-- STATS / ABOUT PREVIEW -->
+        <section class="section">
+            <div class="container container-sm text-center">
+                <div class="glass-card reveal p-xl" style="padding: 40px; margin-bottom: var(--space-2xl);">
+                    <h2 class="section-badge badge-popular mb-md">Tentang Star Champs</h2>
+                    <p class="section-desc mb-xl" style="color: var(--text-dark); font-size: 1.15rem; font-weight: 500;">
+                        Kami berkomitmen memberikan lingkungan inklusif dimana anak-anak dengan berbagai tingkat spektrum dan tantangan perkembangan dapat belajar mandiri melalui pendekatan sensori-motorik dan bermain yang menyenangkan.
+                    </p>
+                    <a href="about/index.html" class="btn btn-secondary btn-sm">Kenali Kami Lebih Dekat →</a>
+                </div>
+                
+                <div class="stats-grid stagger-children">
+                    <div class="stat-card">
+                        <div class="stat-number anim-pulse" data-count="300+">0+</div>
+                        <div class="stat-label">Anak Didampingi</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number anim-pulse" data-count="15+">0+</div>
+                        <div class="stat-label">Terapis & Coach Ahli</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number anim-pulse" data-count="4">0</div>
+                        <div class="stat-label">Ruang Terapi Tematik</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number anim-pulse" data-count="98%">0%</div>
+                        <div class="stat-label">Orang Tua Puas</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROGRAMS PREVIEW -->
+        <section class="section pt-0">
+            <div class="container text-center">
+                <div class="reveal">
+                    <span class="section-badge">Pilihan Terapi</span>
+                    <h2 class="section-title mb-2xl">Program <span>Unggulan Kami</span></h2>
+                </div>
+                
+                <div class="grid-3 stagger-children mb-xl text-left">
+                    <!-- Bloom -->
+                    <div class="card card-lift theme-bloom" style="padding: 24px;">
+                        <div class="flex-between mb-md">
+                            <div class="icon-bloom" style="font-size: 2.5rem; background: var(--program-light); width: 60px; height: 60px; border-radius: 16px; display:flex; align-items:center; justify-content:center;">👶</div>
+                            <span class="badge badge-purple">1-3 Th</span>
+                        </div>
+                        <h3 class="mb-xs" style="font-family: var(--font-heading); color: var(--program-color); font-size: 1.4rem;">Star Bloom</h3>
+                        <p class="text-sm mb-md" style="color: var(--text-mid); font-size: 0.9rem; line-height: 1.5;">Early intervention berbasis bermain untuk optimasi milestone dasar bayi dan balita.</p>
+                        <a href="programs/star-bloom.html" class="btn btn-secondary btn-sm w-full" style="justify-content: center;">Lihat Detail →</a>
+                    </div>
+                    
+                    <!-- Play -->
+                    <div class="card card-lift theme-play" style="padding: 24px;">
+                        <div class="flex-between mb-md">
+                            <div class="icon-play" style="font-size: 2.5rem; background: var(--program-light); width: 60px; height: 60px; border-radius: 16px; display:flex; align-items:center; justify-content:center;">🧸</div>
+                            <span class="badge badge-orange">3-7 Th</span>
+                        </div>
+                        <h3 class="mb-xs" style="font-family: var(--font-heading); color: var(--program-color); font-size: 1.4rem;">Star Play</h3>
+                        <p class="text-sm mb-md" style="color: var(--text-mid); font-size: 0.9rem; line-height: 1.5;">Belajar interaktif terarah untuk kognitif, bahasa, dan interaksi sosial.</p>
+                        <a href="programs/star-play.html" class="btn btn-secondary btn-sm w-full" style="justify-content: center;">Lihat Detail →</a>
+                    </div>
+                    
+                    <!-- Sensory -->
+                    <div class="card card-lift theme-sensory" style="padding: 24px;">
+                        <div class="flex-between mb-md">
+                            <div class="icon-sensory" style="font-size: 2.5rem; background: var(--program-light); width: 60px; height: 60px; border-radius: 16px; display:flex; align-items:center; justify-content:center;">👁️</div>
+                            <span class="badge badge-blue">Terapi Khusus</span>
+                        </div>
+                        <h3 class="mb-xs" style="font-family: var(--font-heading); color: var(--program-color); font-size: 1.4rem;">Star Sensory</h3>
+                        <p class="text-sm mb-md" style="color: var(--text-mid); font-size: 0.9rem; line-height: 1.5;">Terapi integrasi sensori untuk anak dengan regulasi proses sensorik kurang seimbang.</p>
+                        <a href="programs/star-sensory.html" class="btn btn-secondary btn-sm w-full" style="justify-content: center;">Lihat Detail →</a>
+                    </div>
+                    
+                    <!-- Physical -->
+                    <div class="card card-lift theme-physical" style="padding: 24px;">
+                        <div class="flex-between mb-md">
+                            <div class="icon-physical" style="font-size: 2.5rem; background: var(--program-light); width: 60px; height: 60px; border-radius: 16px; display:flex; align-items:center; justify-content:center;">🏃</div>
+                            <span class="badge badge-green">Motorik Kasar</span>
+                        </div>
+                        <h3 class="mb-xs" style="font-family: var(--font-heading); color: var(--program-color); font-size: 1.4rem;">Star Physical</h3>
+                        <p class="text-sm mb-md" style="color: var(--text-mid); font-size: 0.9rem; line-height: 1.5;">Penguatan otot, endurance fisik dan keseimbangan lewat aktivitas gerakan.</p>
+                        <a href="programs/star-physical.html" class="btn btn-secondary btn-sm w-full" style="justify-content: center;">Lihat Detail →</a>
+                    </div>
+                    
+                    <!-- Ready for School -->
+                    <div class="card card-lift theme-rfs" style="padding: 24px;">
+                        <div class="flex-between mb-md">
+                            <div class="icon-rfs" style="font-size: 2.5rem; background: var(--program-light); width: 60px; height: 60px; border-radius: 16px; display:flex; align-items:center; justify-content:center;">🎒</div>
+                            <span class="badge badge-popular" style="box-shadow: none;">Persiapan</span>
+                        </div>
+                        <h3 class="mb-xs" style="font-family: var(--font-heading); color: var(--program-color); font-size: 1.4rem;">Ready for School</h3>
+                        <p class="text-sm mb-md" style="color: var(--text-mid); font-size: 0.9rem; line-height: 1.5;">Transisi kesiapan pra-sekolah mencakup akademik dasar dan regulasi diri.</p>
+                        <a href="programs/star-ready-for-school.html" class="btn btn-secondary btn-sm w-full" style="justify-content: center;">Lihat Detail →</a>
+                    </div>
+                    
+                    <!-- View All -->
+                    <div class="card card-lift flex-col flex-center" style="padding: 24px; background: var(--grad-orange); color: white; border: none;">
+                        <div class="anim-spin mb-md" style="font-size: 3rem;">🌟</div>
+                        <h3 class="mb-sm" style="font-family: var(--font-sub); font-size: 1.3rem;">Lihat Semua Program</h3>
+                        <p class="text-center mb-md" style="font-size: 0.9rem; opacity: 0.9;">Termasuk program bundle Star Harmony & Star Synergy.</p>
+                        <a href="programs/index.html" class="btn btn-secondary btn-sm" style="color: var(--orange-dark);">Jelajahi Program →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRICING TASTER -->
+        <section class="section pt-0">
+            <div class="container container-sm text-center">
+                <div class="reveal">
+                    <span class="section-badge">Investasi Tumbuh Kembang</span>
+                    <h2 class="section-title mb-lg">Simpel & <span>Transparan</span></h2>
+                    
+                    <div class="glass-card mb-lg p-xl" style="padding: 30px;">
+                        <div class="grid-2 align-center">
+                            <div class="text-left">
+                                <h3 style="font-family: var(--font-sub); font-size: 1.2rem; margin-bottom: 8px;">Mulai dari</h3>
+                                <div class="price-big" style="color: var(--orange-dark); font-family: var(--font-heading); font-size: 2.5rem; line-height: 1;">Rp 250.000</div>
+                                <div class="price-period" style="font-size: 0.9rem; color: var(--text-mid);">per sesi reguler (60 menit)</div>
+                            </div>
+                            <div>
+                                <a href="pricing/index.html" class="btn btn-primary btn-lg w-full" style="justify-content: center;">Lihat Daftar Harga Lengkap</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIAL MARQUEE -->
+        <section class="section overflow-hidden reveal">
+            <div class="section-header">
+                <h2 class="section-title">Cerita <span>Bintang Kecil</span></h2>
+            </div>
+            
+            <div class="testimonial-marquee py-md">
+                <div class="testimonial-track">
+                    <!-- Duplicate twice for smooth infinite loop -->
+                    <!-- Batch 1 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">"Sangat terlihat progres motorik kasarnya sejak ikut Star Physical. Terapisnya sabar banget handle anak tantrum."</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar anim-pulse">M</div>
+                            <div>
+                                <h4 class="testimonial-name">Mama Kenzo</h4>
+                                <span class="testimonial-program">Program: Star Physical</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">"Ruang sensory-nya nyaman dan sangat membantu anak saya untuk lebih fokus dan tenang di rumah."</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar" style="background: var(--sky-blue);">B</div>
+                            <div>
+                                <h4 class="testimonial-name">Bunda Alif</h4>
+                                <span class="testimonial-program">Program: Star Sensory</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">"Program Ready for School benar-benar menjawab kekhawatiran saya saat anak mau masuk TK B. Very recommended!"</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar" style="background: var(--grass-dark);">P</div>
+                            <div>
+                                <h4 class="testimonial-name">Papa Dion</h4>
+                                <span class="testimonial-program">Program: Ready for School</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Batch 2 (Duplicate) -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">"Sangat terlihat progres motorik kasarnya sejak ikut Star Physical. Terapisnya sabar banget handle anak tantrum."</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar anim-pulse">M</div>
+                            <div>
+                                <h4 class="testimonial-name">Mama Kenzo</h4>
+                                <span class="testimonial-program">Program: Star Physical</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">"Ruang sensory-nya nyaman dan sangat membantu anak saya untuk lebih fokus dan tenang di rumah."</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar" style="background: var(--sky-blue);">B</div>
+                            <div>
+                                <h4 class="testimonial-name">Bunda Alif</h4>
+                                <span class="testimonial-program">Program: Star Sensory</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">"Program Ready for School benar-benar menjawab kekhawatiran saya saat anak mau masuk TK B. Very recommended!"</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar" style="background: var(--grass-dark);">P</div>
+                            <div>
+                                <h4 class="testimonial-name">Papa Dion</h4>
+                                <span class="testimonial-program">Program: Ready for School</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TEAM & FACILITIES PREVIEW -->
+        <section class="section">
+            <div class="container text-center">
+                <div class="grid-2 gap-xl text-left">
+                    <div class="glass-card p-xl reveal" style="padding: 32px;">
+                        <h3 style="font-family: var(--font-heading); font-size: 1.8rem; margin-bottom: 16px; color: var(--orange-dark);">Tim Profesional Kami</h3>
+                        <p style="color: var(--text-mid); margin-bottom: 24px;">Didampingi oleh terapis, okupasi, dan psikolog anak tersertifikasi yang berpengalaman menangani berbagai spektrum.</p>
+                        <a href="about/our-team.html" class="btn btn-secondary">Lihat Profil Tim Lengkap →</a>
+                    </div>
+                    <div class="glass-card p-xl reveal reveal-delay-2" style="padding: 32px;">
+                        <h3 style="font-family: var(--font-heading); font-size: 1.8rem; margin-bottom: 16px; color: var(--sky-deep);">Fasilitas Tematik</h3>
+                        <p style="color: var(--text-mid); margin-bottom: 24px;">Berbagai ruang bermain dan terapi yang didesain khusus, aman, ergonomis, dan menyenangkan bagi anak.</p>
+                        <a href="about/facilities.html" class="btn btn-blue">Jelajahi Galeri Fasilitas →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FLOATING WHATSAPP -->
+    <a href="#" class="wa-float" target="_blank" data-wa-text="Halo Star Champs Indonesia, saya ingin konsultasi gratis mengenai anak saya.">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.099.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 3.825.001 6.938 3.113 6.938 6.938-.001 3.825-3.113 6.938-6.938 6.938z"/></svg>
+        <div class="wa-float-label">Konsultasi Gratis!</div>
+    </a>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3 class="anim-sway" style="display:inline-block;">⭐</h3> <h3>Star Champs</h3>
+                    <p>Pusat Intervensi Dini dan Terapi Tumbuh Kembang Anak Berkebutuhan Khusus terpercaya di Tangerang.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="footer-social-btn">ig</a>
+                        <a href="#" class="footer-social-btn">fb</a>
+                        <a href="#" class="footer-social-btn">yt</a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Program</h4>
+                    <ul>
+                        <li><a href="programs/star-bloom.html">Star Bloom</a></li>
+                        <li><a href="programs/star-play.html">Star Play</a></li>
+                        <li><a href="programs/star-sensory.html">Star Sensory</a></li>
+                        <li><a href="programs/star-physical.html">Star Physical</a></li>
+                        <li><a href="programs/index.html">Semua Program →</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Informasi</h4>
+                    <ul>
+                        <li><a href="about/index.html">Tentang Kami</a></li>
+                        <li><a href="pricing/index.html">Daftar Harga</a></li>
+                        <li><a href="about/our-team.html">Tim Kami</a></li>
+                        <li><a href="about/facilities.html">Galeri Fasilitas</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Hubungi Kami</h4>
+                    <ul>
+                        <li><a href="contact.html">Lokasi & Kontak</a></li>
+                        <li><a href="pricing/assessment.html">Booking Assessment</a></li>
+                        <li style="color:rgba(255,255,255,0.65); font-size:0.85rem; margin-top:8px;">Jam Buka:<br>Senin - Jumat: 09.00 - 18.00<br>Sabtu: 08.00 - 15.00</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Star Champs Indonesia. Hak Cipta Dilindungi.</p>
+                <p>Website developed for E-Catalogue.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/animations.js"></script>
+</body>
+</html>

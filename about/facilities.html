@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri Fasilitas | Star Champs Indonesia</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="../assets/css/main.css">
+    <link rel="stylesheet" href="../assets/css/animations.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+
+    <style>
+        /* Khusus Masonry/Gallery Grid */
+        .gallery-grid {
+            columns: 3 300px; /* CSS Columns for Masonry Effect */
+            column-gap: 24px;
+            margin-bottom: var(--space-3xl);
+        }
+        
+        .gallery-item {
+            break-inside: avoid;
+            margin-bottom: 24px;
+            position: relative;
+            transform-origin: center;
+            transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        
+        .gallery-img-wrapper {
+            position: relative;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            cursor: zoom-in;
+            display: block; /* Important for masonry img */
+        }
+        
+        .gallery-img-wrapper img {
+            width: 100%;
+            display: block;
+            transition: transform 0.6s ease;
+        }
+        
+        .gallery-item:hover .gallery-img-wrapper img {
+            transform: scale(1.05);
+        }
+        
+        .gallery-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.2) 60%, transparent 100%);
+            opacity: 0;
+            transition: var(--transition-mid);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 20px;
+        }
+        
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+        
+        .zoom-icon {
+            align-self: flex-end;
+            background: rgba(255,255,255,0.2);
+            backdrop-filter: blur(4px);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            transform: scale(0.8) rotate(-10deg);
+            transition: var(--transition-mid);
+        }
+        
+        .gallery-item:hover .zoom-icon {
+            transform: scale(1) rotate(0);
+        }
+        
+        .gallery-info {
+            transform: translateY(15px);
+            transition: var(--transition-mid);
+        }
+        
+        .gallery-item:hover .gallery-info {
+            transform: translateY(0);
+        }
+        
+        .gallery-title {
+            color: white;
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            margin-bottom: 4px;
+            line-height: 1.2;
+        }
+        
+        .gallery-category {
+            color: var(--orange-light);
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        @media (max-width: 768px) {
+            .gallery-grid {
+                columns: 2 150px;
+                column-gap: 16px;
+            }
+            .gallery-item {
+                margin-bottom: 16px;
+            }
+            .gallery-img-wrapper {
+                border-radius: var(--radius-md);
+            }
+            .gallery-title { font-size: 1rem; }
+        }
+        @media (max-width: 480px) {
+            .gallery-grid {
+                columns: 1;
+            }
+            /* Always show overlay on mobile optionally */
+        }
+    </style>
+</head>
+<body style="background: var(--sky-light);">
+    <div class="page-transition-overlay active">
+        <div class="star-loader">⭐</div>
+    </div>
+
+    <!-- Background Layer -->
+    <div class="sky-bg"></div>
+    <div class="clouds-layer"><div class="cloud cloud-1"></div></div>
+
+    <!-- Navbar -->
+    <nav class="navbar scrolled" style="background: rgba(255,255,255,0.97) !important;">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">
+                <div class="nav-logo-icon anim-sway">⭐</div>
+                Star Champs
+            </a>
+            
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link" style="color: var(--orange-dark); font-weight: 700;">Tentang Kami</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="page-wrapper container" style="max-width: 1200px; padding-top: 100px;">
+        
+        <!-- A. HEADER SECTION -->
+        <div class="breadcrumb mb-md reveal text-center flex-center">
+            <a href="../index.html">Home</a> <span class="sep">&gt;</span> 
+            <a href="index.html">Tentang</a> <span class="sep">&gt;</span> 
+            <span class="current">Fasilitas</span>
+        </div>
+
+        <section class="page-hero pt-0 pb-md text-center reveal">
+            <span class="section-badge mb-sm" style="background:var(--grad-purple); color:white; box-shadow:none;">Aman & Ramah Anak</span>
+            <h1 class="page-hero-title mb-sm">Galeri <span>Fasilitas Kami</span></h1>
+            <p class="page-hero-desc">Bukan sekadar ruang kosong, tapi lingkungan yang sengaja didesain untuk menstimulasi fungsi integrasi neurosensori dan motorik sejak langkah pertama anak masuk ke dalam center.</p>
+        </section>
+
+        <!-- Dynamic Filter -->
+        <div class="filter-tabs mt-md mb-xl reveal reveal-delay-2" style="margin-bottom: 40px;">
+            <button class="filter-btn active gallery-filter-btn" data-filter="all">Semua Foto</button>
+            <button class="filter-btn gallery-filter-btn" data-filter="therapy-rooms">Ruang Terapi</button>
+            <button class="filter-btn gallery-filter-btn" data-filter="activities">Kegiatan</button>
+            <button class="filter-btn gallery-filter-btn" data-filter="common-areas">Area Umum & Tunggu</button>
+        </div>
+
+        <!-- MASONRY GALLERY CONTAINER -->
+        <div id="facilities-gallery" class="gallery-grid stagger-children reveal">
+            <!-- Akan di-injeksi via gallery.js / data.js -->
+        </div>
+
+        <!-- LIGHTBOX (Global Lightbox defined in main JS/HTML but trigger here) -->
+
+        <!-- CALL TO ACTION -->
+        <div class="glass-card mb-3xl p-xl flex-between align-center reveal" style="padding:40px; border:2px solid rgba(0,0,0,0.05);">
+            <div>
+                <h3 style="font-family:var(--font-heading); font-size:1.6rem; color:var(--text-dark); margin-bottom:8px;">Ingat Memilih Pusat Terapi Anak</h3>
+                <p style="color:var(--text-mid); font-size:1.05rem; max-width:600px;">Selain kredibilitas terapisnya, kenyamanan sang anak ketika masuk ke area center adalah kunci utama agar anak tidak mogok/tantrum sebelum mulai.</p>
+            </div>
+            
+            <a href="../pricing/assessment.html" class="btn btn-secondary btn-lg" style="color:var(--program-color); border-color:var(--program-mid);">Tanya Jadwal Visit Dulu</a>
+        </div>
+
+    </main>
+
+    <footer class="footer mt-0">
+        <div class="container text-center py-sm">
+            <p style="color:rgba(255,255,255,0.7);">&copy; 2024 Star Champs Indonesia.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../assets/js/data.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/gallery.js"></script>
+    <script src="../assets/js/animations.js"></script>
+</body>
+</html>

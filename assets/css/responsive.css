@@ -1,0 +1,182 @@
+/* ============================================
+   STAR CHAMPS INDONESIA - RESPONSIVE CSS
+   Mobile-first approach is handled by base styles,
+   these are specific media queries for adjustments.
+   ============================================ */
+
+/* ============ TABLET (max-width: 992px) ============ */
+@media (max-width: 992px) {
+  :root {
+    --space-xl: 24px;
+    --space-2xl: 48px;
+    --space-3xl: 64px;
+  }
+
+  .grid-4, .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .nav-menu {
+    display: none; /* Hide desktop menu */
+  }
+
+  .nav-hamburger {
+    display: flex; /* Show hamburger */
+  }
+
+  .nav-cta {
+    display: none; /* Hide CTA in nav on tablet, move to mobile menu */
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .page-hero {
+    padding: 100px 0 40px;
+  }
+}
+
+/* ============ MOBILE PORTRAIT (max-width: 768px) ============ */
+@media (max-width: 768px) {
+  html {
+    font-size: 15px; /* Slightly smaller base font */
+  }
+
+  .container, .container-sm {
+    padding: 0 var(--space-md);
+  }
+
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-4, .grid-3 {
+    grid-template-columns: 1fr; /* Stack everything on mobile */
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr); /* Keep 2 cols for stats if possible, or 1 */
+    gap: var(--space-md);
+  }
+  .stat-card {
+    padding: var(--space-md);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+  }
+
+  .section {
+    padding: var(--space-xl) 0;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .btn {
+    padding: 10px 24px;
+    font-size: 0.9rem;
+  }
+
+  /* Hamburger Menu full screen adjustments */
+  .mobile-menu {
+    padding-top: 80px;
+  }
+
+  /* Pricing Cards */
+  .pricing-card {
+    padding: var(--space-lg);
+  }
+
+  /* Testimonials */
+  .testimonial-card {
+    width: 280px;
+    padding: var(--space-md);
+  }
+
+  /* Mascot Scene scaling */
+  .mascot-scene {
+    height: 200px;
+  }
+  .mascot-star { bottom: 10px; transform: translateX(-50%) scale(0.8); }
+  .mascot-rabbit { left: 5%; transform: scale(0.7); }
+  .mascot-elephant { right: 5%; transform: scale(0.7); }
+  .mascot-butterfly { top: 10px; right: 15%; transform: scale(0.6); }
+
+  .wa-float {
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    font-size: 1.4rem;
+  }
+
+  .wa-float-label {
+    display: none; /* Hide label on mobile to save space */
+  }
+
+  .filter-tabs {
+    gap: var(--space-xs);
+  }
+  .filter-btn {
+    padding: 8px 16px;
+    font-size: 0.85rem;
+  }
+
+  /* Tables for pricing */
+  .pricing-table-wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 0 -var(--space-md);
+    padding: 0 var(--space-md);
+  }
+  
+  .pricing-table {
+    min-width: 600px; /* Ensure table doesn't squish too much */
+  }
+}
+
+/* ============ SMALL MOBILE (max-width: 480px) ============ */
+@media (max-width: 480px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .info-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: var(--space-md);
+  }
+
+  .btn-group {
+    flex-direction: column;
+    width: 100%;
+  }
+  .btn-group .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .page-hero-title {
+    font-size: 2rem;
+  }
+}
+
+/* ============ REDUCED MOTION PREFERENCE ============ */
+/* Handled in animations.css, but repeating key parts here for safety */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
